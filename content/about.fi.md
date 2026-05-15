@@ -30,7 +30,7 @@ Sähköposti
 LinkedIn
 : [anttikoistinen](https://www.linkedin.com/in/anttikoistinen/)
 
-Y-tunnus (Q-itu Solutions Toiminimi)
+Y-tunnus (Kuitu Solutions)
 : 3501709-9
 
 ## Tieteelliset julkaisut
@@ -45,9 +45,9 @@ Y-tunnus (Q-itu Solutions Toiminimi)
 
 ## Muut julkaisut
 
-1. Vaikka tämä kallio tästä häviäisi - suomenkielisen partio Sipoossa 1936-2016. Ikonen, I., Koistinen, A. 2016. Partiolippukunta Sipoon Hukat ry. ISBN: [978-952-93-6747-4](https://www.finna.fi/Record/fikka.4241858)
+* Vaikka tämä kallio tästä häviäisi - suomenkielisen partio Sipoossa 1936-2016. Ikonen, I., Koistinen, A. 2016. Partiolippukunta Sipoon Hukat ry. ISBN: [978-952-93-6747-4](https://www.finna.fi/Record/fikka.4241858)
 
-## Kunnalliset luottamustehtävät
+## Luottamustehtävät
 
 * Mestaritoiminta Oy, hallituksen varapuheenjohtaja
 * Keskisen Uudenmaan Musiikkiopisto, johtokunnan varajäsen
