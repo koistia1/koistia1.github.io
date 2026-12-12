@@ -5,7 +5,7 @@ title: 'Onko Suomi hyvä idea'
 description: 'Yhteiskuntafilosofista funtsailua Suomesta ja sen ideasta'
 summary: 'Yhteiskuntafilosofista funtsailua Suomesta ja sen ideasta'
 ---
-*Essee itsenäisyyspäivänä 2026 ja muutama päivää sen jälkeen*
+*Essee itsenäisyyspäivänä 2026 ja muutama päivä sen jälkeen*
 
 Suomi oli taas suomalaisten huulilla. Olihan itsenäisyyspäivä. [Itsenäisyyspäivän lehdessä](https://www.hs.fi/feature/art-2000011885723.html) kirjoitettiin saamelaislasten sijoittamisista sisäoppilaitoksiin, joissa heidät eristetiin vanhemmistaan, kielestään, kulttuuristaan ja kaikesta lämmöstä ja rakkaudesta, jota lapset kaipaavat. Heräsi kysymys, että mikäs kumma se tällainen maa on: onko tämä Suomi hyvä idea, jos se kohtelee alkuperäiskansaansa näin. 
 
