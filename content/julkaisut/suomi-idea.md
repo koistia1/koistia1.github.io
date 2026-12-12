@@ -9,7 +9,7 @@ summary: 'Yhteiskuntafilosofista funtsailua Suomesta ja sen ideasta'
 
 Suomi oli taas suomalaisten huulilla. Olihan itsenäisyyspäivä. [Itsenäisyyspäivän lehdessä](https://www.hs.fi/feature/art-2000011885723.html) kirjoitettiin saamelaislasten sijoittamisista sisäoppilaitoksiin, joissa heidät eristetiin vanhemmistaan, kielestään, kulttuuristaan ja kaikesta lämmöstä ja rakkaudesta, jota lapset kaipaavat. Heräsi kysymys, että mikäs kumma se tällainen maa on: onko tämä Suomi hyvä idea, jos se kohtelee alkuperäiskansaansa näin. 
 
-Platon ideaopissaan hahmotteli, että ideat ovat tavoittamattomissa, ja aistimme vain niiden heijastumia todellisuudessa: istumme luolassa, jonka seinälle piirtyy vain varjoja siitä, mikä totta ja ideaalia. Jos Suomi olisi idea, millaiset varjot sen valosta lankeaa?
+Platon ideaopissaan hahmotteli, että ideat ovat tavoittamattomissa, ja aistimme vain niiden heijastumia todellisuudessa: istumme luolassa, jonka seinälle piirtyy vain varjoja siitä, mikä totta ja ideaalia. Jos Suomi olisi idea, millaiset varjot sen valosta lankeaisi?
 
 ---
 
