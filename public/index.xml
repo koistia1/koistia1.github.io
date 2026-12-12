@@ -12,8 +12,25 @@
     <generator>Hugo</generator>
     <language>fi</language>
     <copyright>Antti Koistinen © 2025</copyright>
-    <lastBuildDate>Thu, 26 Feb 2026 12:32:45 +0200</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:37:09 +0200</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Onko Suomi hyvä idea</title>
+      <link>http://localhost:1313/julkaisut/suomi-idea/</link>
+      <pubDate>Sat, 12 Dec 2026 12:37:09 +0200</pubDate>
+      <guid>http://localhost:1313/julkaisut/suomi-idea/</guid>
+      <description>Yhteiskuntafilosofista funtsailua Suomesta ja sen ideasta</description>
+    </item>
+    <item>
+      <title>Minusta</title>
+      <link>http://localhost:1313/about/</link>
+      <pubDate>Fri, 15 May 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/about/</guid>
+      <description>&lt;p&gt;Vuonna 2026 sain päätökseen väitöskirjani Aalto-yliopiston kemian tekniikan korkeakoulussa. Tutkimukseni keskittyi selluloosan reaktiivisuuteen, ja keskeisiä sovelluskohteita löytyi muun muassa kehittyvissä tekstiilikuiduissa. Väitöstilaisuuteni pidettiin huhtikuussa 2026.&lt;/p&gt;
+&lt;h1 id=&#34;soveltavan-tutkimuksen-palvelut-metsäteollisuuden-alalle-rahoitushakemukset-ja-tieteellinen-viestintä&#34;&gt;Soveltavan tutkimuksen palvelut metsäteollisuuden alalle, rahoitushakemukset ja tieteellinen viestintä&lt;/h1&gt;
+&lt;p&gt;Perustin toiminimen &lt;em&gt;Kuitu Solutions&lt;/em&gt; tammikuussa 2025. Tarjoan erikoistuneita tutkimuspalveluja eri kokoisille toimijoille metsäteollisuudessa ja tutkimuskentässä.&lt;/p&gt;
+&lt;p&gt;Työni tukee tutkimus- ja innovaatioprosesseja, ja tarjontaani lukeutuu julkisten rahoitushakemusten valmistelu ja kirjoittaminen, korkeatasoisten tieteellisten tekstien tuottaminen sekä monimutkaisten tutkimus- ja teknologiakokonaisuuksien selkeä ja ymmärrettävä esittäminen.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Mitä yhteistä on Androidilla, D&amp;D:llä ja tieteellisellä julkaisemisella?</title>
       <link>http://localhost:1313/julkaisut/2026-02-26/</link>
@@ -84,42 +101,6 @@
       <pubDate>Wed, 29 Jan 2025 15:16:39 +0200</pubDate>
       <guid>http://localhost:1313/julkaisut/ihmisoikeudet_eivat_ole_sekoilua/</guid>
       <description>Käsittelen tasa-arvoa, ihmisoikeuksia ja sukupuolivähemmistöjen oikeuksia vastauksena perussuomalaisten &amp;#34;Sekoilu seis&amp;#34; -vaaliteemaan. Tuon esille, miksi nämä aiheet ovat tärkeitä turvallisuuden ja talouden näkökulmasta sekä miksi keskustelun jatkaminen on välttämätöntä.</description>
-    </item>
-    <item>
-      <title>Minusta</title>
-      <link>http://localhost:1313/about/</link>
-      <pubDate>Mon, 20 Jan 2025 17:32:33 +0200</pubDate>
-      <guid>http://localhost:1313/about/</guid>
-      <description>&lt;p&gt;Olen vuodesta 2020 alkaen tehnyt väitöskirjaa Aalto-yliopiston kemian tekniikan korkeakoulussa. Väitöskirjani käsittelee selluloosan reaktiivisuutta, ja tutkimukseni keskeisiä sovelluskohteita löytyy esimerkiksi uusien tekstiilikuitujen alueelta. Väitöskirjani on tällä hetkellä esitarkastuksessa.&lt;/p&gt;
-&lt;p&gt;Perustin Q-itu Solutions -toiminimen tammikuussa 2025. Osa-aikaisesti tarjoan osaamistani muille ammatinharjoittajille sekä erikokoisille yrityksille. Minulla on laaja kokemus asiantuntijoiden kouluttamisesta, julkisen rahoituksen hakemusten valmistelusta ja kirjoittamisesta sekä sekä tieteellisten tekstien että tutkimus- ja teknologiatiedon kansantajuisten tiivistelmien tuottamisesta.&lt;/p&gt;
-&lt;h2 id=&#34;yhteystiedot&#34;&gt;Yhteystiedot&lt;/h2&gt;
-&lt;dl&gt;
-&lt;dt&gt;Sähköposti&lt;/dt&gt;
-&lt;dd&gt;koistinen[at]iki.fi&lt;/dd&gt;
-&lt;dt&gt;LinkedIn&lt;/dt&gt;
-&lt;dd&gt;&lt;a href=&#34;https://www.linkedin.com/in/anttikoistinen/&#34;&gt;anttikoistinen&lt;/a&gt;&lt;/dd&gt;
-&lt;dt&gt;Y-tunnus (Q-itu Solutions Toiminimi)&lt;/dt&gt;
-&lt;dd&gt;3501709-9&lt;/dd&gt;
-&lt;/dl&gt;
-&lt;h2 id=&#34;tieteelliset-julkaisut&#34;&gt;Tieteelliset julkaisut&lt;/h2&gt;
-&lt;ol&gt;
-&lt;li&gt;&lt;em&gt;Dynamic biogenic carbon accounting and functional properties of wood biochar from five species&lt;/em&gt;. Hossein Baniasadi, Roozbeh Abidnejad, Ziba Fathi, Kristoffer Meinander, Antti Koistinen, Eero Kontturi, Erlantz Lizundia. 2026. &lt;strong&gt;Chemical Engineering Journal&lt;/strong&gt;. doi: &lt;a href=&#34;https://doi.org/10.1016/j.cej.2026.174573&#34;&gt;doi.org/10.1016/j.cej.2026.174573&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;Novel high-consistency forming of all-cellulose composites: The role of sodium hydroxide solvent system on fiber swelling/dissolution and composite properties&lt;/em&gt;. Zamani, E., Ahadian, E., Koistinen, A., Maloney, T. 2025. &lt;strong&gt;Industrial Crops and Products&lt;/strong&gt;. doi: &lt;a href=&#34;https://doi.org/10.1016/j.indcrop.2025.121959&#34;&gt;10.1016/j.indcrop.2025.121959&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;The effect of alkaline pre-treatment on cellulose pulp fiber dissolution&lt;/em&gt;. 2025. Koistinen, A., Vuorinen, T., Maloney, T. 2025. &lt;strong&gt;Carbohydrate Polymer Technologies and Applications&lt;/strong&gt;. doi: &lt;a href=&#34;https://doi.org/10.1016/j.carpta.2025.100978&#34;&gt;10.1016/j.carpta.2025.100978&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;Refinability of mercerized softwood kraft pulp&lt;/em&gt;. Koistinen A., Wang H., et al. 2024. &lt;strong&gt;Cellulose&lt;/strong&gt;. doi: &lt;a href=&#34;https://doi.org/10.1007/s10570-024-05999-2&#34;&gt;10.1007/s10570-024-05999-2&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;Thermodynamically controlled multiphase separation of heterogeneous liquid crystal colloids&lt;/em&gt;. Tao, T., Rigoni, C., Li, H., Koistinen, A., Timonen, JVI., Zhou, J., Kontturi, E., Rojas, OJ., Chu, G. 2023. &lt;strong&gt;Nature Communications&lt;/strong&gt;. doi: &lt;a href=&#34;https://doi.org/10.1038/s41467-023-41054-7&#34;&gt;10.1038/s41467-023-41054-7&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;Effect of pulp prehydrolysis conditions on dissolution and regenerated cellulose pore structure&lt;/em&gt;. Koistinen, A., Phiri, J., et al. 2023. &lt;strong&gt;Cellulose&lt;/strong&gt;. doi: &lt;a href=&#34;https://doi.org/10.1007/s10570-023-05050-w&#34;&gt;10.1007/s10570-023-05050-w&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;Composites of high-temperature thermomechanical pulps and polylactic acid&lt;/em&gt;. Solala, I., Koistinen, A., et al. 2016. &lt;strong&gt;BioResources&lt;/strong&gt;. doi: &lt;a href=&#34;https://doi.org/10.15376/biores.11.1.1125-1140&#34;&gt;10.15376/biores.11.1.1125-1140&lt;/a&gt;&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h2 id=&#34;muut-julkaisut&#34;&gt;Muut julkaisut&lt;/h2&gt;
-&lt;ol&gt;
-&lt;li&gt;Vaikka tämä kallio tästä häviäisi - suomenkielisen partio Sipoossa 1936-2016. Ikonen, I., Koistinen, A. 2016. Partiolippukunta Sipoon Hukat ry. ISBN: &lt;a href=&#34;https://www.finna.fi/Record/fikka.4241858&#34;&gt;978-952-93-6747-4&lt;/a&gt;&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h2 id=&#34;kunnalliset-luottamustehtävät&#34;&gt;Kunnalliset luottamustehtävät&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Mestaritoiminta Oy, hallituksen varapuheenjohtaja&lt;/li&gt;
-&lt;li&gt;Keskisen Uudenmaan Musiikkiopisto, johtokunnan varajäsen&lt;/li&gt;
-&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>

@@ -12,22 +12,23 @@
     <generator>Hugo</generator>
     <language>en</language>
     <copyright>Antti Koistinen © 2025</copyright>
-    <lastBuildDate>Thu, 03 Apr 2025 16:28:34 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 15 May 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/en/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>About</title>
+      <link>http://localhost:1313/en/about/</link>
+      <pubDate>Fri, 15 May 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/en/about/</guid>
+      <description>&lt;p&gt;In 2026, I completed my doctoral work at the School of Chemical Engineering at Aalto University. My research focused on the reactivity of cellulose, with key application areas found for example in emerging textile fibers. I defended my dissertation in April, 2026.&lt;/p&gt;
+&lt;h2 id=&#34;applied-research-services-for-the-forest-products-sector-funding-applications-and-scientific-communication&#34;&gt;Applied research services for the forest products sector, funding applications, and scientific communication&lt;/h2&gt;
+&lt;p&gt;I founded &lt;em&gt;Kuitu Solutions&lt;/em&gt;, a private enterprise, in January 2025. As an independent entrepreneur, I provide specialized research services to professionals and organizations of all sizes within the forest products industry and research.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Municipal and county elections in Finland: a short guide for foreigners</title>
       <link>http://localhost:1313/en/julkaisut/municipal_elections/</link>
       <pubDate>Thu, 03 Apr 2025 16:28:34 +0300</pubDate>
       <guid>http://localhost:1313/en/julkaisut/municipal_elections/</guid>
       <description>A short guide for foreigners on voting in Finland’s municipal and county elections in April 2025. Find out who is eligible, how and where to vote, and why your vote matters.</description>
-    </item>
-    <item>
-      <title>About</title>
-      <link>http://localhost:1313/en/about/</link>
-      <pubDate>Mon, 20 Jan 2025 17:32:33 +0200</pubDate>
-      <guid>http://localhost:1313/en/about/</guid>
-      <description>&lt;p&gt;Since 2020, I have been working on my doctoral dissertation at the School of Chemical Engineering at Aalto University. My research focuses on the reactivity of cellulose, with key application areas found for example in emerging textile fibers. My dissertation is currently under pre-examination.&lt;/p&gt;
-&lt;p&gt;I founded a private enterpreneuship in January 2025 under the name of Q-itu Solutions. As an independent entrepreneur, I offer my expertise to other professionals and companies of various sizes. I have extensive experience in training professionals, preparing and writing public funding applications, and producing both scientific texts and accessible summaries of research and technology topics.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
