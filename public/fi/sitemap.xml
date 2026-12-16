@@ -3,7 +3,7 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>http://localhost:1313/</loc>
-    <lastmod>2026-05-15T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-12T12:37:09+02:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -14,6 +14,22 @@
                 hreflang="fi"
                 href="http://localhost:1313/"
                 />
+  </url><url>
+    <loc>http://localhost:1313/julkaisut/</loc>
+    <lastmod>2026-12-12T12:37:09+02:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/en/julkaisut/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fi"
+                href="http://localhost:1313/julkaisut/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/julkaisut/suomi-idea/</loc>
+    <lastmod>2026-12-12T12:37:09+02:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/about/</loc>
     <lastmod>2026-05-15T00:00:00+00:00</lastmod>
@@ -26,19 +42,6 @@
                 rel="alternate"
                 hreflang="fi"
                 href="http://localhost:1313/about/"
-                />
-  </url><url>
-    <loc>http://localhost:1313/julkaisut/</loc>
-    <lastmod>2026-02-26T12:32:45+02:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="http://localhost:1313/en/julkaisut/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="fi"
-                href="http://localhost:1313/julkaisut/"
                 />
   </url><url>
     <loc>http://localhost:1313/julkaisut/2026-02-26/</loc>

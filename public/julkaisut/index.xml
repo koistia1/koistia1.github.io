@@ -12,8 +12,15 @@
     <generator>Hugo</generator>
     <language>fi</language>
     <copyright>Antti Koistinen © 2025</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 12:37:09 +0200</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:12:51 +0200</lastBuildDate>
     <atom:link href="http://localhost:1313/julkaisut/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Yhden valkokaulustyöläisen tilinpäätös</title>
+      <link>http://localhost:1313/julkaisut/tilinpaatos/</link>
+      <pubDate>Wed, 16 Dec 2026 11:12:51 +0200</pubDate>
+      <guid>http://localhost:1313/julkaisut/tilinpaatos/</guid>
+      <description>Autuaita ovat palkkatyössä käyvät, sillä heidän ei tarvitse selitellä kassoille.</description>
+    </item>
     <item>
       <title>Onko Suomi hyvä idea</title>
       <link>http://localhost:1313/julkaisut/suomi-idea/</link>
