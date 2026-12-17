@@ -32,3 +32,5 @@ Miksi kunnalliset luottamustoimet on kuitenkin sallittuja ilman päivärahan ale
 Päivärahan alenemista isompi moraalinen rangaistus on oikeastaan koko asiaan liittyvä nöyryyttävä papereiden pyörittely. Tästä paperisodasta on vähintään osittain kiittäminen maamme hallitusta, joka leikkauskiihkossaan poisti työttömyysturvan muutaman satasen suojaosan. Mitään oikeaa rahaa tuskin säästyy, sillä uusi työmäärä, eli siis ihmisille maksettava palkka, kuluu näiden selvitysten käsittelyyn kassojen työntekijöiden kasvaneena työaikana.
 
 Autuaita olette te, joilla on vain yksi työnantaja, jolta tulee vuoden aikana samansuuruinen palkka samansisältöisestä työstä kerran kuussa, taukoamatta koko kalenterivuoden ajan. Iloitkaa ja riemuitkaa, sillä palkka, jonka te täällä maan päällä saatte, on valtavan suuri etuoikeus.
+
+![Mielestäni oli kohteliasta tarjota apua. Eihän minulla ole muuta tekemistä.](/koko.png)
